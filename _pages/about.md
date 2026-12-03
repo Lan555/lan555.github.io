@@ -52,6 +52,7 @@ News
 
 <div class="news-box">
   <ul class="news-list">
+    <li><span class="news-date"><em>2026.12</em></span> 🎉 One paper, <a href="https://whathappen0.github.io/DreamTraj/" target="_blank" rel="noopener">DreamTraj</a>, is accepted to <a href="https://aaai.org/conference/aaai/aaai-27/" target="_blank" rel="noopener">AAAI 2027</a>.</li>
     <li><span class="news-date"><em>2026.11</em></span> 🚀 We released <a href="https://arxiv.org/pdf/2611.30254" target="_blank" rel="noopener"><strong>Innata-0</strong></a>, a native embodied world system.</li>
     <li><span class="news-date"><em>2026.07</em></span> 🎉 One paper, <a href="https://arxiv.org/abs/2511.12977" target="_blank" rel="noopener">ArtiWorld</a>, is accepted to <a href="https://acmmm2026.org/" target="_blank" rel="noopener">ACM MM 2026</a>.</li>
     <li><span class="news-date"><em>2026.04</em></span> 🎉 One paper, <a href="https://lan555.github.io/stable/" target="_blank" rel="noopener">STABLE</a>, is accepted to <a href="https://icml.cc/Conferences/2026" target="_blank" rel="noopener">ICML 2026</a>.</li>
@@ -91,7 +92,7 @@ Publications
     <div class="publication-card__content">
       <strong>DreamTraj: Generating 6-DoF Object Trajectories by Reading Unrendered Video Diffusion Latents</strong><br>
       <i class="publication-authors">Tongsheng Ding*, <strong>Zhen Luo*</strong>, Yixuan Yang*, Boyu Wang, Luyang Xie, Jinyu Yang, Feng Zheng</i><br>
-      <i class="publication-venue">arXiv preprint, 2026</i>
+      <i class="publication-venue">AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>), 2027</i>
       <div class="publication-links">
         <a href="https://whathappen0.github.io/DreamTraj/" target="_blank" rel="noopener"><em>[project]</em></a>
         <a href="https://arxiv.org/abs/2608.00486" target="_blank" rel="noopener"><em>[paper]</em></a>
